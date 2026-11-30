@@ -11566,7 +11566,7 @@
         "votes_Siege": 0
       },
       "Walls3": {
-        "blood": true,
+        "blood": "",
         "chosen_class": "",
         "coins": 0,
         "creeper_a": 0,
@@ -40300,7 +40300,10 @@
         "challenge_wins_no_chest_kit_attacking_team_engineer": 0,
         "challenge_wins_5_kit_basic_solo_troll": 0,
         "heads_special_kit_basic_solo_pharaoh": 0,
-        "challenge_wins_4_kit_attacking_team_scout": 0
+        "challenge_wins_4_kit_attacking_team_scout": 0,
+        "challenge_attempts_0": 0,
+        "challenge_attempts_0_kit_attacking_team_scout": 0,
+        "challenge_attempts_0_solo": 0
       },
       "TrueCombat": {
         "coins": 0,

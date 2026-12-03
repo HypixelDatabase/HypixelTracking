@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1796060063388,
+  "lastUpdated": 1796233080325,
   "items": [
     {
       "material": "PAPER",
@@ -34163,6 +34163,18 @@
       "id": "EXPERIMENTATION_TABLE"
     },
     {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTc0MDk2MzY2OTU1MiwKICAicHJvZmlsZUlkIiA6ICJhZTg3MzEyNjBmMzY0ZWE2YjU3YTRkYjI5Mjk1YTA1OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGdW50aW1lX0ZveHlfMTkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc0NTQ2NDViNmE5NjVkOWMzNWY5MzM2OTRmMWVhZDM4MzY4MWM4Mjk4NDQwNjlhMjM4YjVkNDhkNmM2YmFjMCIKICAgIH0KICB9Cn0=",
+        "signature": "Gz3VzLMGu07cNZPXoulCIYVmd0JemMGCY49oY5VKMwH7V8YYUw93hsQceIUniAkKdixlgxbIrnNAEh3Zd14LXBVhwIpTB4jb+CO6VZ7q9MuCGcnU0sfSu6j2e0sC6I9gKXkVNjfy+MFYNyQAv2EAQPlxNqb734NiQfDPn92pWa1EmtTIvAR8YXsFxpHDGiD4gDZvRzWX+gt0dyp6VvCEKkOzdwOjyFXdPeRA6HCPSHYhDJ9pyGgERQ2i1gsLxm0KD66rAnssr6t+WddAutxxPH/ClQFfJLA/FxtN3wEu+lD123wLzUCroNP7ObPVz5pWzzDe0AvPvc7AHMhyp9yBcZfzl7Pzg2CgCLM9K7znnKUgrBf5KuKrbAhtaEKAXd6TlIbXUW+YIcSjeHb963UNzjmi+U9UejF062XJTUwBY50vzkQvYm76TdM2fsKPBIklZtOrHi7jdUypAo7sRtn15GnhvazDxjUVhnc/5i+U5310pBkhgmvqxlB7P5Y1wUEypf3/jOzjPubYGBN+p4TVZLf/UD6yuSOCTas1xXP73Miz1BSUkwqDqzR2RH4HBXgytLvazCMLpIyk4DjFUdwAo0ypMfi5eP5jRMB8LqPxw/Mu3RY/AIhZkj3icQoPl9Zl2ViWAxj9w6sWSAmXxVoyIwq7eQK7m8C3L4b+XB0pAX4="
+      },
+      "name": "Penguin Coffee Table",
+      "furniture": "PENGUIN_COFFEE_TABLE",
+      "tier": "EPIC",
+      "id": "PENGUIN_COFFEE_TABLE"
+    },
+    {
       "material": "PAPER",
       "force_wipe_recomb": true,
       "item_model": "hypixel_skyblock:item/reforge_stones/dwarven_treasure",
@@ -41646,6 +41658,18 @@
       "id": "SKELETOR_CHESTPLATE"
     },
     {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NTUzNDMzMDIxNSwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83NWIzZTBjOTEzODFmMmIyNTc4NmYxODMxOGNmMGJjOTkyNGE0OGY3YjljYjQ1MzdjYjViM2Q4NDYzODQwNDM1IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+        "signature": "Axjdz8Wc8JABbz7lO3GYYy4pz36yhKjEQ6q1ZLZJpvOErlxDe3kOn/TylV2UOm9qN4p1oz6f8AjOBx9A5Cx7m4S+yHkpn5/2dgJYLlSK6S0YrknMvqvlYy/6lWxtz0V+eXy9ZoxHSHZRxN2benNl25ANdYnLJFQM3Dxm6Gn1PP/jniDEKy/o6lunBGDWZUaRUtxU2JqYwr4bch8mzc62VAkWzJ78KpJM+o1rzciC0uBRVpnZniGjIQ57RGOehM1wMr+hFuLsuV0ervwFnWNZZAJcGGkJCzuA6cRms2vrdDquHJmCuPJMATAVEAu9In2bwP/o6po9dD90EhifMz+uoz/XqW9ceG5Y33eSx1HvInXzpYJsrCTXt3TSq1/R2Dgr9Hu2MpTW5b3fEqX6jxOrgZkr/khkCdb2qkyfhhVl6jFbwiZW9/2JUaH3LIGAFYv2gp1zPukufEcVSAxVVuCVWHxLyhk6ORtX5l0NAh+EYUyHg7PLyjW6NJXwxcQztel0FcSX6Wi/RjViiUL+Uq6qvQBNkrCqfM+rA2SvH++yBM+yDbJ0bvsBEtVtxgJNOVdZRl47/xG8UzqLIPisV1B5QotkdElGcq+LVB6M+3o83+yEboecDtxRm8k2LgDq23HlmYRV2ZqmbofHGIRBjRIqI7iqoL7dNBpyPt4LXwHW6dk="
+      },
+      "name": "Ice Knight Minion Skin",
+      "category": "COSMETIC",
+      "tier": "EPIC",
+      "id": "ICE_KNIGHT_PERSONALITY"
+    },
+    {
       "material": "NETHER_BRICK_STAIRS",
       "name": "Nether Brick Stairs",
       "npc_sell_price": 2,
@@ -47869,6 +47893,18 @@
       "tier": "EPIC",
       "unstackable": true,
       "id": "SHADOW_ASSASSIN_ADMIRAL"
+    },
+    {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTYzMTk4MjgzNTkyNiwKICAicHJvZmlsZUlkIiA6ICI5MWYwNGZlOTBmMzY0M2I1OGYyMGUzMzc1Zjg2ZDM5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdG9ybVN0b3JteSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jZWUwZjI2NjU3MzEwNDBhMGYyNWE2MmM0OGFmZmQ5Mzc4YzlhMWYxNmZkMWFmMGQ4NmJmNTc0NDc5NjBhYzYyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+        "signature": "S0Ugn/61fVJS9k15rtQqBnpDPNsl4bQux/zKewLG811LgXbkAN5qh7OCOVBqbIEwXLTqjQNFaJxI5XG97FXGogs0aDeMxW2mlYbN2pe6BvTRe0z9mLan5++jZdYnFS9SbL5K5tTz3tgeGBrU9/Q2huXBTjtNHWoruEZcxogQNC/ei+A2WltvIz8JSy5f8crDEJbTT+PbOV+9EK3Un53RfPWU/Q8VPoGhks12kze90fieHGT0Z6Cu778dWvWpO9M2emdHPBc+qEEmsDwM8k5GeIKwDX3o4f+KGsPQnjwHZBJmaCsZJQDota8Kip/rT8hNaFbu1Snz80Y060BxrzMAwX8UoVGTFOPlZSqxbDdvD2fCYLSHivzvYNoqD3J/t5fj907bkYADopqU7W4WUyejAlou2ZXt6kI2BAh4TJSF6ZlqI0BGZ1fLLhX4dXVRxe7e1+V6hN2wbQRaDV4uExsrp7oYdQe93UtOjh4QcpF1I0O+OcQo0C4F4JC7mMwE4g4+ua2TgcLqCFLbQ4dMUXTGt/bJvmB4sQxZQH9X5I5jwFBk/rM9Fh/FniUoG8T5UNjAFrfC/6gAh+akM9MOYQ3tvTZPELrrCUlHmHu8tELW3mFXN45kL8VH8npCLPofZNswJodThbzgoOpeUXY2Z9kniArvbYgNSWuiPWsz14UMN4Y="
+      },
+      "name": "Penguin Chair",
+      "furniture": "PENGUIN_CHAIR",
+      "tier": "EPIC",
+      "id": "PENGUIN_CHAIR"
     },
     {
       "material": "DARK_OAK_DOOR_ITEM",
@@ -62112,6 +62148,18 @@
         "WALK_SPEED": 3
       },
       "id": "SPEED_RING"
+    },
+    {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTcwMTI1Nzg1ODU3MCwKICAicHJvZmlsZUlkIiA6ICJhODJkZTliNjZhYjE0OGZhOTQ3OGY0OWJiZjg5OTk1YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJmdWhyM3JibDRiIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhjMjJlNjExYjVhMmU5MGJhMTM0YjA3ZTlhOTdmMDgyMjNmMGJiNDY5YWMxNzkyMjgyMzM2ZTNkYzZhZGE3OWMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "signature": "lgbBft/VNQ1/abHvLE9rP/kirGsqG6X53mYgCnszXa1g3t6tvpBcna+E00/XgKV+1BFBtVV/iDCpfkkPHcxR6SezBhZR9mtnDZrwAG7ffekcrjLO6GW2SgZTCX+ncB0fmfg9T5lblJxKBLLBPxviqgT1vyQUUYvDZVFCgK+oRMbWF5FRA3IHhIzoYltsxIzcMmONUGUANc7xJeQKPzX1zfx6EHqsaL23/pRjmdHQDiJUfIYhctUmTn6tiRlgyhh57pC5Rk8PAYBDrgETYBIJpd9pmJia+fqq4+0iGU+ML2+zgTUqu1dnURqN3WtrT3aYE4Qs5Xz2bxueaJqX6OoG7jt1vmC/m2yYG6whSsty2Br9Zl5DZUXVFgs3OyoY9LDiE+CO8v9hMt6e8O0is8QDXJViJ6c9OglEVS5IuCz06HQDpY7DJhPg6mK9MuUdBovXo2RAq4CIiB1cJR1X8W8Y01M3hs5OIOSe2E8MoHxd1hW2Anwt+qE3X7p2DQE5LzJzjAW3EGzqfgAnGO5of1RruT6xxQi01LeWUeV/vQaIe8ymsuT0qySAP6iT7eV2KuDhNCxnBAPZ+iY6qoHO/QvqE949IdrdW3+28tkNKjLHTDGw1wrc9rlbxxq+ZvWN3L6wGJccd/+SmvUvUN/kH8mTVgkQ237UKcN0GlYP0eYd+Xo="
+      },
+      "name": "Penguin Bed",
+      "furniture": "PENGUIN_BED",
+      "tier": "EPIC",
+      "id": "PENGUIN_BED"
     },
     {
       "material": "RED_ROSE",
@@ -81797,6 +81845,18 @@
       "id": "TITANIUM_DRILL_3"
     },
     {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTYyNzc0MjYyMjQ5MCwKICAicHJvZmlsZUlkIiA6ICJmZDQ3Y2I4YjgzNjQ0YmY3YWIyYmUxODZkYjI1ZmMwZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDEyIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NiNWZhYTIxOGFlMTQzMDhhNWYwMDk5NzMzNjhlOWJmYmY0NGJjMzAwOTI5MzNiNGQ1ODg0MjA5Y2VkN2YwNmEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==",
+        "signature": "ucWx4g0HuaUIKiBk5H7jHrIDbnjyoxOhp15eusJxrOH/EQJb/g4y0xciKKEaCTExanidbjxAvhpWCaMdyMBZGpeNgQo0WVYBvS1PLZuoikvyzFcdxyw4ZsscSHppgtkZVLIGf9gKw6b5FD+1aKfgX9EuVNHbXsrfDZMjzXlix+nyLUOVsBvFn4NMgiVO8M1ISCM7YKZBJ1ODCK2uufc14pWgWp8VyX+d3w0YU9fcj0NsHus8GR5BRMYJ19PtVqp15sx57njkYlAZtWrno1exS7a4hP1uxEqios3Wy6teJWv4LM5l6COi9pNCNKNxthEBB4z046IcWEMvh3YiN4T18vnHPz9YM6Cl13km3LFEKsNpz1RjIcoyqHutB9B+EW8cRiHYVAkcTjDbHtvog/CvLAZG1V+z0UJhpB1uVe/c/In13hLIk3h9K1RUR4FhhS/Kax11JKl34UjQVVKmytr9xlhY97doYtFMtxA2i6KPGai4jpvtqbqkrCAj42cYUhQjGv3W7NzlxQnZWjeWBxDezeSLIE9Yg4r9b7+VZQTnu5sQ5Z/DJ9Ye+7sMAdCiM6rHi53KkspbB9e8OwV1iq3HqDgnI2GrHXlxLNHh1vBv7uZAvJ90kvo8RcN+UwUCx8Q4wKc4jX4peN9zc5neG20uefAJGT8Uae1LXYFrMViWEEU="
+      },
+      "name": "Penguin Plushie",
+      "furniture": "PENGUIN_PLUSHIE",
+      "tier": "EPIC",
+      "id": "PENGUIN_PLUSHIE"
+    },
+    {
       "material": "FLINT",
       "name": "Flint",
       "npc_sell_price": 4,
@@ -95280,6 +95340,18 @@
       "unstackable": true,
       "museum": true,
       "id": "PET_SKIN_DOLPHIN_SNUBNOSE"
+    },
+    {
+      "material": "SKULL_ITEM",
+      "durability": 3,
+      "skin": {
+        "value": "ewogICJ0aW1lc3RhbXAiIDogMTY3NzA1NzYzMzI0MSwKICAicHJvZmlsZUlkIiA6ICIwNDNkZWIzOGIyNjE0MTg1YTIzYzU4ZmI2YTc5ZWZkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJWaXRhbFNpZ256MiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iNDg5ZTJkOTAxZTQ2YTM2MDJjMWRlZTc4ZWRmMTQ1ZTc3NTA0YzMxODYxN2JlOTY1NjhmZGRjODIzMTNlYWMiCiAgICB9CiAgfQp9",
+        "signature": "K01r2bsn4M9PYfVp3xQ5exon4VHIZFUB+3yqzIfIIiKBY8jE5hYLy5AQIHlVnTugW07QuRUCO2HEMRDdmaWH6ZfP+lAsBs2v79fXoalPSAiqJiRqByd1cZ1MbtXxgT/Ii1fnhAOWHvNe3ngUkbzN17LIm44jEvm/Uyt8sxgoILKSnEu4zzFnhTIC41kxqPTxNaNx+oMy+d5D/g9U5Z1g249Qckrz7N7UGwbD/0wAwLgjQC5UMW0nJBnMBonl53DoQOLbuTnLpTSpkk/u8/alB8M536+IgOkniloqlSwf5bt4PsQoDbfPv9sTJfNtlfjOhsAhr425VgHPulO8BYWG4VsOHHsxNo4ZxOIKwne6HRT3Bm7+5FwIqyc7wIDyOn+ELayEpPnOEERwh0XYd4e0ijrpaf7ZciFigojWg00naY4oqYNjVcjujBwOwvMQwPmWpkRpkZHqzLYMqKTJRByGi5ZChU8mRXh+H+HpiaDi3CjbgCfIQti69XuP0Pi6JxyhDyTwNFPRXWtXve6KyEHBxYZr3v5OD0wFr9Fmt0XXpgPEX4OAINIDi0ZiIdQVbrrskaOU+BetX5pozt3qD0hQ8PXwU55Fva3XmTJN3FsRGaeYe1VBrHrycB50kMhgi3Y+vROQGJMLA7kpsv2LCklSEdAYsLCLEwEu65zrPbYRVZA="
+      },
+      "name": "Penguin Dresser",
+      "furniture": "PENGUIN_DRESSER",
+      "tier": "EPIC",
+      "id": "PENGUIN_DRESSER"
     },
     {
       "material": "LEATHER_BOOTS",

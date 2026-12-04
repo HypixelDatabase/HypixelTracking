@@ -311,7 +311,8 @@
       "duels_duels_killer": 0,
       "christmas2017_advent_2025": 0,
       "arcade_disasters_prepared": 0,
-      "arcade_disasters_survivalist": 0
+      "arcade_disasters_survivalist": 0,
+      "christmas2017_advent_2026": 0
     },
     "achievementsOneTime": [],
     "auto_spawn_pet": true,
@@ -70274,6 +70275,13 @@
         "VIP_PLUS": true,
         "VIP": true,
         "NORMAL": true
+      },
+      "12-2026": {
+        "NORMAL": true,
+        "VIP": true,
+        "VIP_PLUS": true,
+        "MVP": true,
+        "MVP_PLUS": true
       }
     },
     "dmcrates-10-2019": {
@@ -72694,6 +72702,12 @@
         "2026": {
           "levelling": {
             "experience": 0
+          },
+          "adventRewards": {
+            "day1": 0,
+            "day2": 0,
+            "day4": 0,
+            "day3": 0
           }
         }
       },

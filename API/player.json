@@ -53333,6 +53333,12 @@
                 "sent": 0,
                 "received": 0
               }
+            },
+            "2026": {
+              "happy_holidays": {
+                "progression": 0,
+                "claimed": 0
+              }
             }
           }
         },
@@ -63422,7 +63428,8 @@
           "become_rabbit": true,
           "easter_guide_2026": true,
           "summer_guide_2026": true,
-          "halloween_guide_2026": true
+          "halloween_guide_2026": true,
+          "christmas_guide_2026": true
         },
         "discoveredZones": {
           "port": true,
@@ -72682,6 +72689,11 @@
           "completed_holiday_quests": 0,
           "baking": {
             "best_score": 0
+          }
+        },
+        "2026": {
+          "levelling": {
+            "experience": 0
           }
         }
       },

@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1796408859778,
+  "lastUpdated": 1796742212498,
   "achievements": {
     "arcade": {
       "one_time": {
@@ -11978,6 +11978,11 @@
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
         },
+        "DEATH_DID_THEM_PART": {
+          "points": 15,
+          "name": "Death did them part",
+          "description": "Kill a Tier 5 Tarantula Broodfather"
+        },
         "KING_OF_THE_PETS": {
           "points": 10,
           "name": "King Of The Pets",
@@ -12890,7 +12895,7 @@
         "INTO_THE_DEEP": {
           "points": 5,
           "name": "Into the Deep",
-          "description": "Reach the obsidian sanctuary in the Deep Caverns",
+          "description": "Reach the Diamond Reserve in the Deep Caverns",
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
         },
@@ -12943,6 +12948,12 @@
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
         },
+        "DROWNING_IN_INTELLIGENCE": {
+          "points": 5,
+          "name": "Drowning in Intelligence",
+          "description": "???",
+          "secret": true
+        },
         "HUMBLE_BEGINNINGS": {
           "points": 5,
           "name": "Humble Beginnings",
@@ -12985,6 +12996,12 @@
           "description": "Unlock all of Neuroscientist Kat's rewards in the Rift",
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
+        },
+        "WHEEEEEEEE": {
+          "points": 5,
+          "name": "Wheeeeeeee!",
+          "description": "???",
+          "secret": true
         },
         "FRIAR_LAWRENCE": {
           "points": 25,
@@ -13053,7 +13070,7 @@
         "ADVANCED_TRANSPORTATION": {
           "points": 5,
           "name": "Advanced Transportation",
-          "description": "Sell an item using the Enchanted Hopper",
+          "description": "Sell an item using the Enchanted Golden Hopper",
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
         },
@@ -13170,6 +13187,11 @@
           "description": "Obtain a New Year's Cake from the Baker",
           "gamePercentUnlocked": 1,
           "globalPercentUnlocked": 1
+        },
+        "SPIRITBUSTER": {
+          "points": 15,
+          "name": "SpiritBuster",
+          "description": "Kill a Tier 5 Sven Packmaster"
         },
         "DRAGONS_EGG": {
           "points": 15,
@@ -13913,7 +13935,7 @@
           ]
         }
       },
-      "total_points": 3125,
+      "total_points": 3165,
       "total_legacy_points": 5
     },
     "skyclash": {

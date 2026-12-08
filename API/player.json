@@ -9802,7 +9802,8 @@
           "win.druids_shotgun",
           "case.golden_axe",
           "orange",
-          "win.butter_slatherer"
+          "win.butter_slatherer",
+          "beam.candy_cane"
         ],
         "sight": "",
         "trigger": "",
@@ -27101,7 +27102,13 @@
           "sprays_dragon_trophy",
           "cage_rib_cage",
           "cage_killer",
-          "kit_mythical_fishmonger_prestige_5"
+          "kit_mythical_fishmonger_prestige_5",
+          "sprays_ornamental_tree",
+          "sprays_dragon_x_stitch",
+          "sprays_santas_helpers",
+          "sprays_ornaments",
+          "cage_chimney",
+          "cage_fireplace"
         ],
         "paid_souls": 0,
         "team_instant_smelting": 0,
@@ -50814,7 +50821,17 @@
           "sprays_ugly_spooky_sweater",
           "sprays_wither_spectre_bestiary",
           "sprays_dragon_trophy",
-          "npcskin_skull_stack"
+          "npcskin_skull_stack",
+          "npcskin_krampus",
+          "islandtopper_krampus",
+          "sprays_ornaments",
+          "sprays_ornamental_tree",
+          "sprays_dragon_x_stitch",
+          "sprays_santas_helpers",
+          "islandtopper_wolf",
+          "npcskin_nutcracker",
+          "islandtopper_cookies",
+          "islandtopper_ice_fishing"
         ],
         "chest_history": "",
         "bedwars_box": 0,
@@ -54043,7 +54060,12 @@
           "kill_note_candles",
           "kill_note_dragon_trophy",
           "kill_note_ugly_spooky_sweater",
-          "kill_note_wither_spectre_bestiary"
+          "kill_note_wither_spectre_bestiary",
+          "gravestone_festive_candles",
+          "kill_note_dragon_x_stitch",
+          "kill_note_ornaments",
+          "kill_note_ornamental_tree",
+          "kill_note_santas_helpers"
         ],
         "MurderMystery_openedChests": 0,
         "MurderMystery_openedCommons": 0,
@@ -57754,7 +57776,12 @@
           "emblem_popsicle",
           "projectile_trail_water_sprinkler",
           "cage_withering",
-          "emblem_crossed_bones"
+          "emblem_crossed_bones",
+          "emblem_wreath",
+          "cage_present",
+          "emblem_christmas_tree",
+          "emblem_candle",
+          "emblem_bauble"
         ],
         "active_cosmetictitle": "",
         "current_sumo_winstreak": 0,
@@ -60381,7 +60408,9 @@
           "backdrops_fireworks",
           "island_firework",
           "island_skull",
-          "backdrops_cemetery"
+          "backdrops_cemetery",
+          "backdrops_gingerbread",
+          "island_snow_globe"
         ],
         "wins_teams_normal": 0,
         "wins_solo_normal": 0,
@@ -67320,7 +67349,12 @@
         "furniture_salem_large_sofa",
         "furniture_salem_fireplace",
         "furniture_witch_belongings",
-        "furniture_black_cat_plushie"
+        "furniture_black_cat_plushie",
+        "furniture_penguin_plushie",
+        "furniture_penguin_dresser",
+        "furniture_penguin_coffee_table",
+        "furniture_penguin_chair",
+        "furniture_penguin_bed"
       ],
       "visibilityDisabled": true,
       "tutorialStep": "",
@@ -72710,12 +72744,15 @@
             "day3": 0,
             "day5": 0,
             "day6": 0,
-            "day7": 0
+            "day7": 0,
+            "day8": 0
           },
           "presents": {
             "MAIN_LOBBY_34": true,
             "MAIN_LOBBY_1": true,
-            "MAIN_LOBBY_28": true
+            "MAIN_LOBBY_28": true,
+            "PROTOTYPE_1": true,
+            "MAIN_LOBBY_38": true
           }
         }
       },

@@ -9802,6 +9802,11 @@
             "status": "",
             "progress": 0,
             "completed_at": 0
+          },
+          "show_gertrude_gold_golem_pet_blueprint": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
           }
         },
         "collection": {
@@ -11989,7 +11994,10 @@
             "restless_spirit_120": 0,
             "poochtergeist": 0,
             "poochtergeist_120": 0,
-            "wild_spirit": 0
+            "wild_spirit": 0,
+            "generator_squid": 0,
+            "generator_cod": 0,
+            "generator_pufferfish": 0
           },
           "mythos": {
             "burrows_chains_complete": {
@@ -13586,7 +13594,12 @@
             "deep_caverns_diamond_hidden_cavern",
             "deep_caverns_hidden_cavern",
             "golemforge_poppy_garden",
-            "deep_caverns_cult_baths"
+            "deep_caverns_cult_baths",
+            "deep_caverns_blacksmith",
+            "deep_caverns_bank",
+            "deep_caverns_cult_library",
+            "golemforge_coles_home",
+            "deep_caverns_redstone_hidden_cavern"
           ],
           "disabled_potion_effects": [],
           "temp_stat_buffs": [
@@ -14588,7 +14601,8 @@
             "ENCHANTED_COOKED_PUFFERFISH": 0,
             "ENCHANTED_COOKED_TROPICAL_FISH": 0,
             "ENCHANTED_GLASS": 0,
-            "INK_SPLAT": 0
+            "INK_SPLAT": 0,
+            "SVEN_FRAGMENT": 0
           },
           "backpack_contents": {
             "0": {

@@ -61180,7 +61180,8 @@
           "knights_hall": 0,
           "cozy": 0,
           "monastery": 0,
-          "dirigible": 0
+          "dirigible": 0,
+          "cemetery": 0
         },
         "selected_prefix_icon": "",
         "seasonal_wins": 0,
@@ -63208,6 +63209,20 @@
                   "orb": 0,
                   "treasure": 0,
                   "junk": 0
+                }
+              },
+              "christmas": {
+                "water": {
+                  "fish": 0,
+                  "junk": 0,
+                  "treasure": 0,
+                  "orb": 0
+                },
+                "ice": {
+                  "orb": 0,
+                  "junk": 0,
+                  "fish": 0,
+                  "treasure": 0
                 }
               }
             },
@@ -72847,6 +72862,9 @@
             "WOOL_3": true,
             "PROTOTYPE_3": true,
             "PROTOTYPE_2": true
+          },
+          "baking": {
+            "best_score": 0
           }
         }
       },

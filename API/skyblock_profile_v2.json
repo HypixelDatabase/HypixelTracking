@@ -137,7 +137,8 @@
           "bag_upgrades_purchased": 0,
           "highest_magical_power": 0,
           "sort": "",
-          "pending_slot_refund_notification": 0
+          "pending_slot_refund_notification": 0,
+          "liquid_tuning_consumed": 0
         },
         "leveling": {
           "experience": 0,
@@ -3894,7 +3895,10 @@
             "murkbat_58": 0,
             "shellwise_14": 0,
             "shellwise_12": 0,
-            "baby_bayou_sludge_25": 0
+            "baby_bayou_sludge_25": 0,
+            "restless_spirit_120": 0,
+            "poochtergeist_120": 0,
+            "wild_spirit_40": 0
           },
           "deaths": {
             "enderman_1": 0,
@@ -4987,7 +4991,8 @@
             "witch_15": 0,
             "atoned_revenant_5": 0,
             "atoned_champion_5": 0,
-            "mutant_tarantula_4": 0
+            "mutant_tarantula_4": 0,
+            "sven_packmaster_5": 0
           },
           "migration": true,
           "milestone": {
@@ -5738,7 +5743,9 @@
             "closed_helia_menu",
             "stat_unlock_notification_timber",
             "bag_xp_recheck2",
-            "ghostfly_soul"
+            "ghostfly_soul",
+            "stat_unlock_notification_pet_growth",
+            "first_sea_walker"
           ],
           "collect_log": {
             "status": "",
@@ -9735,6 +9742,66 @@
             "status": "",
             "progress": 0,
             "completed_at": 0
+          },
+          "craft_smelting_talisman": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "claim_lazy_miner_pickaxe": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "place_smelting_talisman": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "travel_to_deep_caverns": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "craft_personal_mining_compactor": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "talk_to_elder_paige": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "elder_paige_enchant_pickaxe": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "elder_paige_enchanted_cult": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "collect_lazy_miner_coal": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "give_lazy_miner_coal": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "reach_coal_collection_1": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
+          },
+          "talk_to_smelter_sienna": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
           }
         },
         "collection": {
@@ -9976,7 +10043,8 @@
           "RUBY_VEILSHROOM": 0,
           "TIGHTLY_TIED_HAY_BALE": 0,
           "HUGE_MUSHROOM_1": 0,
-          "HUGE_MUSHROOM_2": 0
+          "HUGE_MUSHROOM_2": 0,
+          "COPPER_INGOT": 0
         },
         "player_stats": {
           "deaths": {
@@ -11914,7 +11982,14 @@
             "pest_ghostfly": 0,
             "baby_bayou_sludge_25": 0,
             "baby_magma_slug_200": 0,
-            "reindrake": 0
+            "reindrake": 0,
+            "restless_spirit": 0,
+            "alpha_soul": 0,
+            "follower_soul": 0,
+            "restless_spirit_120": 0,
+            "poochtergeist": 0,
+            "poochtergeist_120": 0,
+            "wild_spirit": 0
           },
           "mythos": {
             "burrows_chains_complete": {
@@ -12330,7 +12405,8 @@
             "sparkling_specialist": 0,
             "head_start": 0,
             "eagles_advantage": 0,
-            "fairies_refund_processed": true
+            "fairies_refund_processed": true,
+            "axed_refund_processed": true
           },
           "visited_modes": [],
           "experience": {
@@ -13148,7 +13224,19 @@
             "HONEYCOMB_9",
             "CLAY_BALL_8",
             "CLAY_BALL_9",
-            "METAL_HEART_5"
+            "METAL_HEART_5",
+            "COPPER_INGOT_-1",
+            "COPPER_INGOT_9",
+            "COPPER_INGOT_8",
+            "COPPER_INGOT_7",
+            "COPPER_INGOT_6",
+            "COPPER_INGOT_1",
+            "COPPER_INGOT_5",
+            "COPPER_INGOT_4",
+            "COPPER_INGOT_3",
+            "COPPER_INGOT_2",
+            "SAND_8",
+            "SAND_9"
           ],
           "visited_zones": [
             "dynamic_portal_island",
@@ -13476,7 +13564,29 @@
             "safari_icy",
             "safari_cavern",
             "meteorologist",
-            "observatory"
+            "observatory",
+            "restless_cave",
+            "golemforge_rock_petting_zoo",
+            "golemforge_iron_mine",
+            "golemforge",
+            "golemforge_bank",
+            "golemforge_gold_mine",
+            "golemforge_blacksmith",
+            "golemforge_golemheart_mine",
+            "golemforge_copper_mine",
+            "golemforge_the_mint",
+            "golemforge_pickaxe_shop",
+            "golemforge_rustys_closet",
+            "deep_caverns_piglins_den",
+            "deep_caverns_enchanted_cultgrounds",
+            "golemforge_library",
+            "deep_caverns_rock_petting_zoo",
+            "deep_caverns_slimehold",
+            "deep_caverns_enchanting_shop",
+            "deep_caverns_diamond_hidden_cavern",
+            "deep_caverns_hidden_cavern",
+            "golemforge_poppy_garden",
+            "deep_caverns_cult_baths"
           ],
           "disabled_potion_effects": [],
           "temp_stat_buffs": [
@@ -14466,7 +14576,19 @@
             "VINYL_PRAY_FOR_ME": 0,
             "VINYL_CRICKET_CHOIR": 0,
             "VINYL_IMAGINE_DRAGONFLIES": 0,
-            "VINYL_FIREFLY": 0
+            "VINYL_FIREFLY": 0,
+            "COPPER_INGOT": 0,
+            "ENCHANTED_COPPER_INGOT": 0,
+            "ENCHANTED_COPPER_BLOCK": 0,
+            "LEECH_SUCKER": 0,
+            "WALKER_SCUTE": 0,
+            "SOGGY_SKULL": 0,
+            "GLISTENING_SCALE": 0,
+            "HYDRA_HEART": 0,
+            "ENCHANTED_COOKED_PUFFERFISH": 0,
+            "ENCHANTED_COOKED_TROPICAL_FISH": 0,
+            "ENCHANTED_GLASS": 0,
+            "INK_SPLAT": 0
           },
           "backpack_contents": {
             "0": {
@@ -14694,7 +14816,9 @@
               "boss_attempts_tier_3": 0,
               "boss_attempts_tier_0": 0,
               "boss_attempts_tier_1": 0,
-              "boss_attempts_tier_2": 0
+              "boss_attempts_tier_2": 0,
+              "boss_attempts_tier_4": 0,
+              "boss_kills_tier_4": 0
             },
             "zombie": {
               "claimed_levels": {
@@ -17328,7 +17452,8 @@
             "rabbit_youth": 0,
             "flora": 0,
             "catacombs_cap": 0,
-            "fiesta_fortune": 0
+            "fiesta_fortune": 0,
+            "fragment_extract": 0
           }
         },
         "loadout": {

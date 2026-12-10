@@ -9807,6 +9807,11 @@
             "status": "",
             "progress": 0,
             "completed_at": 0
+          },
+          "talk_to_redstone_miner_compactor": {
+            "status": "",
+            "progress": 0,
+            "completed_at": 0
           }
         },
         "collection": {
@@ -11997,7 +12002,11 @@
             "wild_spirit": 0,
             "generator_squid": 0,
             "generator_cod": 0,
-            "generator_pufferfish": 0
+            "generator_pufferfish": 0,
+            "generator_tropical_fish": 0,
+            "wild_spirit_40": 0,
+            "copper_golem": 0,
+            "lonewolf": 0
           },
           "mythos": {
             "burrows_chains_complete": {
@@ -13599,7 +13608,8 @@
             "deep_caverns_bank",
             "deep_caverns_cult_library",
             "golemforge_coles_home",
-            "deep_caverns_redstone_hidden_cavern"
+            "deep_caverns_redstone_hidden_cavern",
+            "deep_caverns_emerald_hidden_cavern"
           ],
           "disabled_potion_effects": [],
           "temp_stat_buffs": [
@@ -14602,7 +14612,8 @@
             "ENCHANTED_COOKED_TROPICAL_FISH": 0,
             "ENCHANTED_GLASS": 0,
             "INK_SPLAT": 0,
-            "SVEN_FRAGMENT": 0
+            "SVEN_FRAGMENT": 0,
+            "MYTHIC_BAIT": 0
           },
           "backpack_contents": {
             "0": {

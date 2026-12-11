@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1796742212498,
+  "lastUpdated": 1796928918419,
   "achievements": {
     "arcade": {
       "one_time": {
@@ -11981,7 +11981,9 @@
         "DEATH_DID_THEM_PART": {
           "points": 15,
           "name": "Death did them part",
-          "description": "Kill a Tier 5 Tarantula Broodfather"
+          "description": "Kill a Tier 5 Tarantula Broodfather",
+          "gamePercentUnlocked": 1,
+          "globalPercentUnlocked": 1
         },
         "KING_OF_THE_PETS": {
           "points": 10,
@@ -12952,7 +12954,9 @@
           "points": 5,
           "name": "Drowning in Intelligence",
           "description": "???",
-          "secret": true
+          "secret": true,
+          "gamePercentUnlocked": 1,
+          "globalPercentUnlocked": 1
         },
         "HUMBLE_BEGINNINGS": {
           "points": 5,
@@ -13001,7 +13005,9 @@
           "points": 5,
           "name": "Wheeeeeeee!",
           "description": "???",
-          "secret": true
+          "secret": true,
+          "gamePercentUnlocked": 1,
+          "globalPercentUnlocked": 1
         },
         "FRIAR_LAWRENCE": {
           "points": 25,
@@ -13191,7 +13197,9 @@
         "SPIRITBUSTER": {
           "points": 15,
           "name": "SpiritBuster",
-          "description": "Kill a Tier 5 Sven Packmaster"
+          "description": "Kill a Tier 5 Sven Packmaster",
+          "gamePercentUnlocked": 1,
+          "globalPercentUnlocked": 1
         },
         "DRAGONS_EGG": {
           "points": 15,

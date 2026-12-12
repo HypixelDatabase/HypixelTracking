@@ -53359,6 +53359,15 @@
               },
               "two_week_phase": {
                 "progression": 0
+              },
+              "gift_exchange": {
+                "progression": 0
+              },
+              "season_of_giving": {
+                "progression": 0
+              },
+              "winter_vacation": {
+                "progression": []
               }
             }
           }
@@ -72766,7 +72775,8 @@
             "day8": 0,
             "day9": 0,
             "day10": 0,
-            "day11": 0
+            "day11": 0,
+            "day12": 0
           },
           "presents": {
             "MAIN_LOBBY_34": true,

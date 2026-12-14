@@ -6,12 +6,12 @@ jobs:
   update-deps:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
         with:
           token: ${{ secrets.PAT }}
-      - uses: actions/setup-node@v1
+      - uses: actions/setup-node@v7
         with:
-          node-version: '18.x'
+          node-version: '24.x'
       - name: Update tracked files
         id: vars
         env:
@@ -21,6 +21,6 @@ jobs:
           npm start
           echo "COMMIT_MESSAGE"="$(git status --porcelain | wc -l) files | $(git status --porcelain|awk '{print "basename " $2}'| sh | sed '{:q;N;s/\n/, /g;t q}')" >> $GITHUB_ENV
       - name: Commit changes
-        uses: stefanzweifel/git-auto-commit-action@v4.0.0
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: ${{ env.COMMIT_MESSAGE }}

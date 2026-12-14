@@ -69,13 +69,13 @@ module.exports = [
     type: 'skyblock_profile_v2',
     values: fallbackProfileUuids,
     valuesLeaderboard: 'garden',
-    transform: (obj, { merge, uniqueArrayElements }) => {
+    transform: (obj, merge) => {
       let uuid = {};
       Object.keys(obj.profile.members).forEach(profile => {
         try {
           delete obj.profile.members[profile].jacob2.contests;
         } catch (e) {}
-        uuid = merge(uuid, obj.profile.members[profile], { arrayMerge: uniqueArrayElements });
+        uuid = merge(uuid, obj.profile.members[profile]);
         delete obj.profile.members[profile];
       });
       obj.profile.members.uuid = uuid;

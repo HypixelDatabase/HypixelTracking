@@ -1,6 +1,6 @@
 const axios = require('axios');
 const mc = require('minecraft-protocol');
-const merge = require('deepmerge');
+const deepMerge = require('@fastify/deepmerge')({mergeArray: uniqueArrayElements});
 const unzipper = require('unzipper');
 const fs = require('fs');
 const puppeteer = require('puppeteer');
@@ -31,9 +31,11 @@ function log(msg = '', level = 'info', timer) {
   console.log(`${logprefix[level]} ${msg} ${timeStr}`);
 }
 
-function uniqueArrayElements(target, source) {
-  const destination = target.slice().concat(source);
-  return [...new Set(destination)];
+function uniqueArrayElements(options) {
+  return function (target, source) {
+    const destination = target.slice().concat(source);
+    return [...new Set(destination)];
+  }
 }
 
 async function get(url) {
@@ -100,12 +102,12 @@ const tasks = [
 
         try {
           if (Object.hasOwn(entry, 'transform')) {
-            results = results.map((result) => entry.transform(result, { merge, uniqueArrayElements }));
+            results = results.map((result) => entry.transform(result, deepMerge));
           }
 
           if (results.length > 1) {
             results.forEach((result) => {
-              obj = merge(obj, result, { arrayMerge: uniqueArrayElements });
+              obj = deepMerge(obj, result);
             });
             // Anonymize data & remove extra array entries
             obj = normalizeObject(obj);
@@ -178,7 +180,7 @@ const tasks = [
       const page = await browser.newPage();
       await page.goto('https://api.hypixel.net', { waitUntil: 'networkidle2' });
 
-      const client = await page.target().createCDPSession();
+      const client = await page.createCDPSession();
       await client.send('Page.setDownloadBehavior', {
         behavior: 'allow',
         downloadPath: path.resolve('./API/')

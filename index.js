@@ -31,9 +31,11 @@ function log(msg = '', level = 'info', timer) {
   console.log(`${logprefix[level]} ${msg} ${timeStr}`);
 }
 
-function uniqueArrayElements(target, source) {
-  const destination = target.slice().concat(source);
-  return [...new Set(destination)];
+function uniqueArrayElements(options) {
+  return function (target, source) {
+    const destination = target.slice().concat(source);
+    return [...new Set(destination)];
+  }
 }
 
 async function get(url) {

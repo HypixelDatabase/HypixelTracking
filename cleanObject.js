@@ -43,28 +43,6 @@ function shouldHideObject(key) {
   )
 }
 
-function deepMerge(target, source) {
-  if (source === undefined) return target;
-  if (source === null || typeof source !== 'object') return source;
-
-  if (Array.isArray(source)) {
-    const items = source.map((item) => deepMerge(undefined, item));
-    return Array.isArray(target) ? [...new Set(target.concat(items))] : items;
-  }
-
-  const isObject = target !== null && typeof target === 'object' && !Array.isArray(target);
-  const merged = isObject ? { ...target } : {};
-
-  for (const [key, value] of Object.entries(source)) {
-    if (key === '__proto__') continue;
-
-    const previous = Object.hasOwn(merged, key) ? merged[key] : undefined;
-    merged[key] = deepMerge(previous, value);
-  }
-
-  return merged;
-}
-
 function normalizeObject(object) {
   const o = { ...object };
   const keys = Object.keys(o).filter((key) => {
@@ -110,4 +88,4 @@ function normalizeObject(object) {
   return o;
 }
 
-module.exports = { containsBadKey, deepMerge, normalizeObject };
+module.exports = { containsBadKey, normalizeObject };

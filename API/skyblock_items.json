@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1797380428119,
+  "lastUpdated": 1796910414503,
   "items": [
     {
       "material": "PAPER",
@@ -79059,7 +79059,7 @@
       "glowing": true,
       "category": "PET_ITEM",
       "tier": "UNCOMMON",
-      "npc_sell_price": 5000,
+      "npc_sell_price": 10000,
       "id": "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON"
     },
     {
@@ -80466,7 +80466,7 @@
         "signature": "timVq4nnDmg8DxOYL06IcIgfmwRMIeeQvtB7I4u8b9hfX5pYVu7zAUXTAl8S8RvgZdrU5E2ewvLyC13RJpEvXD6jrizBrFtLVDhdDzMEw2dQSslj42P8IeSEWyIKnvNKV+8pjKhP9DRxzO72waa9UhlsqLjM21T1O+qShVZW2h8sGY0O+5mlXal+c5i7QqiM/F2aj4PM/cMT/0OCfa2L9lx2uMZi7Lt7Iql5uSO9yoY5k7qSy08GbLteQzTHwA1SJjHIYrkMsSSrjrzD2WVWlvZ2/qal4XxjMWxSEoFKRJ/STceZ3uC5pnO5FY303lvp7zYKwIR1pDnISw9AtJy2sjoPT4NcpGU2Fe3gnTLPjGI3ihQwEemywFo7FP6yqyH7jvbFkebADkoBlw49UYV1zUakoXy3git2ct2oQgJw00zpFu9yLWVkqbZFL0x4Pb4iFRaAtM10qlpb5F9Q1taW6COx0Yu1Y0vpOWBY1r3LXl4eNQ8efxAAvFIv5G8/T3EHobzRKtE1VCHXFai+b3t+I4br0nr5TWaOUUtHZILYM1ZIFOObFreXqnKQH/Rrx5ikILtWGuEWH+VOC1ABoZJtRYC7jbMb0CmMAqW32oWPOWQT838OQol8FQ6W3NPXvTW/miY8LG96NbNR5xSQdJXdcA0IXqI1rW4U4/fUr9Pska0="
       },
       "name": "Scavenger Talisman",
-      "obtainment": "Recipe unlocked from {recipe_unlock:SCAVENGER_TALISMAN}.",
+      "obtainment": "Purchased from the {npc:adventurer}.",
       "category": "ACCESSORY",
       "npc_sell_price": 200,
       "components": [

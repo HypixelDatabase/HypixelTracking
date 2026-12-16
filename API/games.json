@@ -1,6 +1,6 @@
 {
   "success": true,
-  "lastUpdated": 1797439134805,
+  "lastUpdated": 1784302293539,
   "games": {
     "QUAKECRAFT": {
       "modeNames": {
@@ -63,7 +63,7 @@
         "dynamic": "Private Island",
         "mining_3": "Dwarven Mines",
         "garden": "The Garden",
-        "mining_1": "Golemforge",
+        "mining_1": "Gold Mine",
         "combat_2": "Blazing Fortress",
         "mining_2": "Deep Caverns",
         "combat_1": "Spider's Den"
@@ -205,7 +205,6 @@
     },
     "PROTOTYPE": {
       "modeNames": {
-        "RAVENGARD_DUNGEON": "Ravengard Dungeon Solo",
         "RAVENGARD_DUNGEON_TRIO": "Ravengard Dungeon Trios",
         "RAVENGARD_TUTORIAL": "Ravengard Tutorial",
         "RAVENGARD_HUB": "Ravengard Hub"

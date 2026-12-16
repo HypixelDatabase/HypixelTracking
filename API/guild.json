@@ -1,20 +1,8 @@
 {
-  "cause": "",
-  "throttle": true,
   "success": true,
   "guild": {
-    "hideGmTag": true,
-    "memberSizeLevel": 0,
-    "bankSizeLevel": 0,
-    "canTag": true,
-    "vipCount": 0,
-    "mvpCount": 0,
-    "canMotd": true,
-    "canParty": true,
-    "motd": [],
-    "discord": "",
-    "chatThrottle": 0,
     "_id": "",
+    "name": "",
     "coins": 0,
     "coinsEver": 0,
     "created": 0,
@@ -27,28 +15,16 @@
         "expHistory": {}
       }
     ],
-    "name": "",
     "tag": "",
-    "publiclyListed": true,
     "joinable": true,
-    "banner": {
-      "Base": "",
-      "Patterns": [
-        {
-          "Pattern": "",
-          "Color": ""
-        }
-      ]
-    },
-    "tagColor": "",
     "achievements": {
       "WINNERS": 0,
       "EXPERIENCE_KINGS": 0,
       "ONLINE_PLAYERS": 0
     },
     "exp": 0,
+    "chatMute": 0,
     "legacyRanking": 0,
-    "name_lower": "",
     "ranks": [
       {
         "name": "",
@@ -58,38 +34,62 @@
         "priority": 0
       }
     ],
-    "chatMute": 0,
+    "publiclyListed": true,
+    "name_lower": "",
+    "tagColor": "",
     "description": "",
-    "preferredGames": [],
     "guildExpByGameType": {
-      "BEDWARS": 0,
-      "SURVIVAL_GAMES": 0,
-      "ARENA": 0,
-      "MURDER_MYSTERY": 0,
-      "ARCADE": 0,
-      "HOUSING": 0,
-      "SKYBLOCK": 0,
-      "PIT": 0,
-      "VAMPIREZ": 0,
-      "DUELS": 0,
-      "BATTLEGROUND": 0,
-      "WALLS": 0,
-      "SUPER_SMASH": 0,
-      "WOOL_GAMES": 0,
-      "PAINTBALL": 0,
-      "SPEED_UHC": 0,
-      "REPLAY": 0,
-      "BUILD_BATTLE": 0,
-      "LEGACY": 0,
-      "PROTOTYPE": 0,
-      "SKYWARS": 0,
-      "UHC": 0,
-      "GINGERBREAD": 0,
-      "WALLS3": 0,
-      "TNTGAMES": 0,
-      "SMP": 0,
       "QUAKECRAFT": 0,
-      "MCGO": 0
-    }
-  }
+      "WALLS": 0,
+      "PAINTBALL": 0,
+      "SURVIVAL_GAMES": 0,
+      "TNTGAMES": 0,
+      "VAMPIREZ": 0,
+      "WALLS3": 0,
+      "ARCADE": 0,
+      "ARENA": 0,
+      "MCGO": 0,
+      "UHC": 0,
+      "BATTLEGROUND": 0,
+      "SUPER_SMASH": 0,
+      "GINGERBREAD": 0,
+      "HOUSING": 0,
+      "SKYWARS": 0,
+      "SPEED_UHC": 0,
+      "PROTOTYPE": 0,
+      "BEDWARS": 0,
+      "MURDER_MYSTERY": 0,
+      "BUILD_BATTLE": 0,
+      "DUELS": 0,
+      "PIT": 0,
+      "LEGACY": 0,
+      "REPLAY": 0,
+      "SKYBLOCK": 0,
+      "SMP": 0,
+      "WOOL_GAMES": 0
+    },
+    "banner": {
+      "Base": "",
+      "Patterns": [
+        {
+          "Pattern": "",
+          "Color": ""
+        }
+      ]
+    },
+    "preferredGames": [],
+    "hideGmTag": true,
+    "memberSizeLevel": 0,
+    "bankSizeLevel": 0,
+    "canTag": true,
+    "vipCount": 0,
+    "mvpCount": 0,
+    "canMotd": true,
+    "canParty": true,
+    "motd": [],
+    "discord": "",
+    "chatThrottle": 0
+  },
+  "cause": "",
+  "throttle": true
 }

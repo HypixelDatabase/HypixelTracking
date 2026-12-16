@@ -1,12 +1,11 @@
 const axios = require('axios');
 const mc = require('minecraft-protocol');
-const deepMerge = require('@fastify/deepmerge')({mergeArray: uniqueArrayElements});
 const unzipper = require('unzipper');
 const fs = require('fs');
 const puppeteer = require('puppeteer');
 const urls = require('./urls');
 const path = require('path');
-const { normalizeObject } = require('./cleanObject.js');
+const { deepMerge, normalizeObject } = require('./cleanObject.js');
 
 require('dotenv').config();
 const apiKey = process.env.HYPIXEL_API_KEY || '';
@@ -29,13 +28,6 @@ function log(msg = '', level = 'info', timer) {
     timeStr = `\x1b[32m+${Math.round((stop[0] * 1e9 + stop[1]) / 1e6)}ms\x1b[0m`;
   }
   console.log(`${logprefix[level]} ${msg} ${timeStr}`);
-}
-
-function uniqueArrayElements(options) {
-  return function (target, source) {
-    const destination = target.slice().concat(source);
-    return [...new Set(destination)];
-  }
 }
 
 async function get(url) {
@@ -106,11 +98,8 @@ const tasks = [
           }
 
           if (results.length > 1) {
-            results.forEach((result) => {
-              obj = deepMerge(obj, result);
-            });
             // Anonymize data & remove extra array entries
-            obj = normalizeObject(obj);
+            obj = normalizeObject(results.reduce(deepMerge, obj));
           } else {
             obj = results[0];
           }

@@ -1,0 +1,1 @@
+{"model":{"type":"condition","property":"carried","on_false":{"type":"model","model":"hypixel_ravengard:ui/menu/button/mode_solo","tints":[{"type":"dye","default":0}]},"on_true":{"type":"model","model":"hypixel_ravengard:ui/menu/press/mode_solo","tints":[{"type":"dye","default":0}]},"transformation":[1,0,0,4,0,1,0,0,0,0,1,0,0,0,0,1]},"oversized_in_gui":true}

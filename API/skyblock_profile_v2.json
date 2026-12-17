@@ -2072,7 +2072,10 @@
           "powder_spent_non_refundable_mithril_2": 0,
           "powder_spent_non_refundable_glacite_3": 0,
           "powder_spent_non_refundable_glacite_4": 0,
-          "powder_spent_non_refundable_glacite_5": 0
+          "powder_spent_non_refundable_glacite_5": 0,
+          "powder_spent_non_refundable_gemstone_3": 0,
+          "powder_spent_non_refundable_gemstone_4": 0,
+          "powder_spent_non_refundable_gemstone_5": 0
         },
         "bestiary": {
           "kills_zombie_1": 0,
@@ -14628,7 +14631,8 @@
             "COMMON_BAIT": 0,
             "RARE_BAIT": 0,
             "UNCOMMON_BAIT": 0,
-            "TARANTULA_FRAGMENT": 0
+            "TARANTULA_FRAGMENT": 0,
+            "VOIDGLOOM_FRAGMENT": 0
           },
           "backpack_contents": {
             "0": {
@@ -17126,13 +17130,16 @@
                 "spent_non_refundable": 0
               },
               "3": {
-                "spent": 0
+                "spent": 0,
+                "spent_non_refundable": 0
               },
               "4": {
-                "spent": 0
+                "spent": 0,
+                "spent_non_refundable": 0
               },
               "5": {
-                "spent": 0
+                "spent": 0,
+                "spent_non_refundable": 0
               },
               "total": 0
             }

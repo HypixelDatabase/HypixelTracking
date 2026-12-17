@@ -16319,7 +16319,11 @@
               "toggle_collector": true,
               "toggle_deep_waters": true,
               "beekeeper": 0,
-              "toggle_beekeeper": true
+              "toggle_beekeeper": true,
+              "axe_toss": 0,
+              "galateas_might": 0,
+              "toggle_axe_toss": true,
+              "toggle_galateas_might": true
             },
             "foraging_4": {
               "center_of_the_forest": 0,
@@ -16815,7 +16819,8 @@
             "foraging_2": "",
             "mining_3": "",
             "mining_4": "",
-            "mining_5": ""
+            "mining_5": "",
+            "foraging_3": ""
           },
           "tokens_spent": {
             "mountain": 0,
@@ -18599,7 +18604,8 @@
               "power_stone": "",
               "tuning_points_slot": 0,
               "pet": "",
-              "mining_core_selected_slot": 0
+              "mining_core_selected_slot": 0,
+              "foraging_core_selected_slot": 0
             },
             "22": {
               "id": 0,
@@ -18629,15 +18635,31 @@
             },
             "25": {
               "id": 0,
-              "name": ""
+              "name": "",
+              "armor_set_id": 0,
+              "equipment_set_id": 0,
+              "power_stone": "",
+              "tuning_points_slot": 0,
+              "pet": "",
+              "favoredBait": ""
             },
             "26": {
               "id": 0,
-              "name": ""
+              "name": "",
+              "armor_set_id": 0,
+              "equipment_set_id": 0,
+              "power_stone": "",
+              "tuning_points_slot": 0,
+              "pet": ""
             },
             "27": {
               "id": 0,
-              "name": ""
+              "name": "",
+              "armor_set_id": 0,
+              "equipment_set_id": 0,
+              "power_stone": "",
+              "tuning_points_slot": 0,
+              "pet": ""
             }
           }
         },

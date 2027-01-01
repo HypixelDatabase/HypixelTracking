@@ -2075,7 +2075,10 @@
           "powder_spent_non_refundable_glacite_5": 0,
           "powder_spent_non_refundable_gemstone_3": 0,
           "powder_spent_non_refundable_gemstone_4": 0,
-          "powder_spent_non_refundable_gemstone_5": 0
+          "powder_spent_non_refundable_gemstone_5": 0,
+          "powder_spent_non_refundable_mithril_3": 0,
+          "powder_spent_non_refundable_mithril_4": 0,
+          "powder_spent_non_refundable_mithril_5": 0
         },
         "bestiary": {
           "kills_zombie_1": 0,
@@ -5004,7 +5007,8 @@
             "riftstalker_bloodfiend_1": 0,
             "voidgloom_seraph_2": 0,
             "tarantula_beast_4": 0,
-            "sven_packmaster_3": 0
+            "sven_packmaster_3": 0,
+            "follower_soul_5": 0
           },
           "migration": true,
           "milestone": {
@@ -10616,7 +10620,8 @@
             "mutant_tarantula": 0,
             "restless_spirit": 0,
             "poochtergeist": 0,
-            "tarantula_beast": 0
+            "tarantula_beast": 0,
+            "follower_soul": 0
           },
           "kills": {
             "mushroom_cow": 0,
